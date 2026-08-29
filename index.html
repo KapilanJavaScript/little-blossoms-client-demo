@@ -305,7 +305,7 @@
       height: 2.4rem; display: flex; align-items: center;
       box-shadow: 0 -6px 20px rgba(58,46,41,.18);
     }
-    .promo-bar__track { display: inline-block; white-space: nowrap; animation: promo-scroll 24s linear infinite; }
+    .promo-bar__track { display: inline-block; white-space: nowrap; animation: promo-scroll 24s linear infinite; padding-right: 3rem; box-sizing: border-box; }
     .promo-bar__track span { margin-right: 3rem; font-size: .92rem; color: #fff; letter-spacing: .02em; }
     .promo-bar__track a { color: var(--sun); text-decoration: none; }
     .promo-bar__track a:hover { text-decoration: underline; }
@@ -316,7 +316,7 @@
       color: #fff; font-size: 15px; line-height: 1; cursor: pointer; z-index: 2;
     }
     @keyframes promo-scroll { to { transform: translateX(-50%); } }
-    .whatsapp-float { bottom: 3rem; }
+    .whatsapp-float { bottom: 3.4rem; }
     .promo-bar.hidden { display: none; }
     .promo-bar.hidden ~ .whatsapp-float, .promo-bar.hidden + .whatsapp-float { bottom: 1.25rem; }
     /* Scroll popup */
@@ -348,7 +348,7 @@
       margin-top: 1.05rem; background: none; border: none; color: var(--muted);
       font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: .2em;
     }
-    @media (max-width: 640px) { .promo-bar { height: 2.2rem; } .whatsapp-float { bottom: 2.9rem; } }
+    @media (max-width: 640px) { .promo-bar { height: 2.2rem; } .whatsapp-float { bottom: 3.2rem; } }
     /* ===== END TEMPORARY CLIENT-DEMO ===== */
 
     /* Interactive */
